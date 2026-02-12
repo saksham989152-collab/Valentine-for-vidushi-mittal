@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Vidushi 💖</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  color: white;
+  padding: 40px;
+}
+
+.page {
+  display: none;
+}
+
+button {
+  padding: 12px 25px;
+  margin: 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  background-color: #ff4b5c;
+  color: white;
+}
+
+button:hover {
+  background-color: #ff1e3c;
+}
+
+.gift-box {
+  display: inline-block;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: rgba(255,255,255,0.2);
+  cursor: pointer;
+  width: 220px;
+}
+
+.gift-box img {
+  width: 180px;
+  height: 180px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Background Music -->
+<audio id="bgMusic" autoplay loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
+</audio>
+
+<!-- Page 1 -->
+<div id="page1" class="page" style="display:block;">
+  <h1>Vidushi… I need a moment of your heart 💖</h1>
+  <p>
+    I don’t know when it started…<br>
+    Maybe in our random talks,<br>
+    Maybe in your smile,<br>
+    Or maybe in the way you care without even trying.<br><br>
+    Being around you feels different.<br>
+    Peaceful. Special. Real.<br><br>
+    And today… I just want to say what my heart has been hiding.
+  </p>
+  <button onclick="nextPage(2)">Go to next page 💌</button>
+</div>
+
+<!-- Page 2 -->
+<div id="page2" class="page">
+  <h1>So Vidushi… 💞</h1>
+  <h2>Will you be my Valentine? 💌</h2>
+  <button onclick="nextPage(3)">💖 Yes</button>
+  <button onclick="alert('Are you sure? My heart might cry 🥺 Try again ❤️')">💔 No</button>
+</div>
+
+<!-- Page 3 -->
+<div id="page3" class="page">
+  <h1>Since you said YES… 💖</h1>
+  <p>Choose your Valentine surprise 🎁✨</p>
+
+  <div class="gift-box" onclick="teddyGift()">
+    <img src="https://images.unsplash.com/photo-1601758064224-9f6f3f63c9a6" alt="Teddy Bear">
+    <p>🧸 Cute Teddy Bears</p>
+  </div>
+
+  <div class="gift-box" onclick="flowerGift()">
+    <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946" alt="Flower Bouquet">
+    <p>🌸 Beautiful Flower Bouquet</p>
+  </div>
+</div>
+
+<script>
+function nextPage(pageNumber) {
+  document.querySelectorAll('.page').forEach(page => page.style.display = "none");
+  document.getElementById("page" + pageNumber).style.display = "block";
+}
+
+function teddyGift() {
+  alert("These teddy bears will keep you company whenever I’m not around… but I’ll always be your favorite one 🧸💖");
+}
+
+function flowerGift() {
+  alert("Flowers may fade, but my feelings for you won’t. This bouquet is just a small symbol of how special you are 🌸💞");
+}
+
+// 🎵 Set low volume
+var music = document.getElementById("bgMusic");
+music.volume = 0.2; // 20% volume
+</script>
+
+</body>
+</html>
